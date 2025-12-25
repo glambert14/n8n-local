@@ -1,0 +1,7 @@
+{
+  "deploy": {
+    "numReplicas": 1,
+    "healthcheckPath": "/healthz",
+    "restartPolicyType": "ON_FAILURE"
+  }
+}
